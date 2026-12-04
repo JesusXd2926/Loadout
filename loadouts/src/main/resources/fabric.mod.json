@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "loadouts",
+  "version": "${version}",
+  "name": "Loadouts",
+  "description": "One-click settings profiles (AFK, PvP, ...).",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.loadouts.LoadoutsClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
